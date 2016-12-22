@@ -1,7 +1,7 @@
-**[[1. Overview | Home#Overview]]**  
-**[[2. Installation | Home#Installation]]**  
-**[[3. Usage | Home#Usage]]**  
-**[[4. APIs]]**  
+**[1. Overview](#Overview)**  
+**[2. Installation](#Installation)**  
+**[3. Usage](#Usage)**  
+**[4. APIs](#APIs)**  
 * [new Objectbox()](#API_Objectbox)
 * [box.isEmpty()](#API_isEmpty)
 * [box.has()](#API_has)
