@@ -22,4 +22,4 @@
 * [.sync()](#API_sync)
 * [.maintain()](#API_maintain)
   
-**[5. Advanced Topic]**  
+**[5. Advanced Topic](#Advanced)**  
