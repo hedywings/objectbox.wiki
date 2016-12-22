@@ -492,17 +492,19 @@ box.modify(27, 'x', 'hello', function (err, diffSnippet) {
         console.log(err);
     } else {
         console.log(diffSnippet);
-        // diffSnippet equals to { x: 'hello' }
-        // object data in database is now updated to 
-        // {
-        //     x: 'hello',
-        //     y: 11,
-        //     z: {
-        //         z1: 'hello',
-        //         z2: false,
-        //         z3: 0
-        //     }
-        // }
+        /*
+        diffSnippet equals to { x: 'hello' }
+        object data in database is now updated to 
+        {
+            x: 'hello',
+            y: 11,
+            z: {
+                z1: 'hello',
+                z2: false,
+                z3: 0
+            }
+        }
+        */
     }
 
     box.modify(27, 'z.z2', true, function (err, diffSnippet) {
@@ -510,17 +512,19 @@ box.modify(27, 'x', 'hello', function (err, diffSnippet) {
             console.log(err);
         } else {
             console.log(diffSnippet);
-            // diffSnippet equals to { z: { z2: true }}
-            // object data in database is now updated to 
-            // {
-            //     x: 'hello',
-            //     y: 11,
-            //     z: {
-            //         z1: 'hello',
-            //         z2: true,
-            //         z3: 0
-            //     }
-            // }
+            /*
+            diffSnippet equals to { z: { z2: true }}
+            object data in database is now updated to 
+            {
+                x: 'hello',
+                y: 11,
+                z: {
+                    z1: 'hello',
+                    z2: true,
+                    z3: 0
+                }
+            }
+            */
         }
 
         box.modify(27, 'z.z4', 1, function (err, diffSnippet) {
@@ -567,17 +571,19 @@ box.replace(27, 'x', 'hello', function (err, numReplaced) {
         console.log(err);
     } else {
         console.log(numReplaced);
-        // numReplaced equals to 1
-        // obj data in database is updated to 
-        // {
-        //     x: 'hello',
-        //     y: 11,
-        //     z: {
-        //         z1: 'hello',
-        //         z2: false,
-        //         z3: 0
-        //     }
-        // }
+        /*
+        numReplaced equals to 1
+        obj data in database is updated to 
+        {
+            x: 'hello',
+            y: 11,
+            z: {
+                z1: 'hello',
+                z2: false,
+                z3: 0
+            }
+        }
+        */
     }
 
     box.replace(27, 'z.z2', true, function (err, numReplaced) {
@@ -585,17 +591,19 @@ box.replace(27, 'x', 'hello', function (err, numReplaced) {
             console.log(err);
         } else {
             console.log(numReplaced);
-            // numReplaced equals to 1
-            // obj data in database is updated to 
-            // {
-            //     x: 'hello',
-            //     y: 11,
-            //     z: {
-            //         z1: 'hello',
-            //         z2: true,
-            //         z3: 0
-            //     }
-            // }
+            /*
+            numReplaced equals to 1
+            obj data in database is updated to 
+            {
+                x: 'hello',
+                y: 11,
+                z: {
+                    z1: 'hello',
+                    z2: true,
+                    z3: 0
+                }
+            }
+            */
         }
 
         box.replace(27, 'z.z4', 1, function (err, numReplaced) {
@@ -611,16 +619,18 @@ box.replace(27, 'x', 'hello', function (err, numReplaced) {
                 console.log(err);
             } else {
                 console.log(numReplaced);
-                // numReplaced equals to 1
-                // obj data in database is updated to 
-                // {
-                //     x: 'hi',
-                //     y: 11,
-                //     z: {
-                //         z11: 'hi',
-                //         z2: true
-                //     }
-                // }
+                /*
+                numReplaced equals to 1
+                obj data in database is updated to 
+                {
+                    x: 'hi',
+                    y: 11,
+                    z: {
+                        z11: 'hi',
+                        z2: true
+                    }
+                }
+                */
             }
         });
     });
