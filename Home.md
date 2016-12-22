@@ -8,14 +8,14 @@
 <br />
 
 <a name="Installation"></a>
-## 2 Installation
+## 2. Installation
 
 > $ npm install objectbox --save
 
 <br />
 
 <a name="Usage"></a>
-## 3 Basic Usage
+## 3. Basic Usage
 
 **objectbox** exports its functionalities as a constructor (Objectbox Class). To create a box, just new an instance from the Objectbox class with input arguments of `database` and `maxNum`.  
 * The parameter `database` is the file path to tell NeDB where should your data persist. If you like to use your own database, just let `database` be your datastore object.
@@ -34,7 +34,7 @@ var Objectbox = require('objectbox'),
 <br />
 
 <a name="APIs"></a>
-## 4 APIs
+## 4. APIs
 
 <a name="API_Objectbox"></a>  
 ### new Objectbox([database][, maxNum])  
@@ -689,7 +689,10 @@ box.maintain(function (err) {
 ```
 
 <a name="Advanced"></a>
-## 5 Advanced Topic: How to use your own database with objectbox
+<br />
+*************************************************
+## 5. Advanced Topic
+### How to use your own database with objectbox
 
 To use your own datastore, you can create a box like this:  
 
