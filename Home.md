@@ -1,25 +1,3 @@
-# objectbox
-A dictionary to maintain objects with persistence. 
-
-[![NPM](https://nodei.co/npm/objectbox.png?downloads=true)](https://nodei.co/npm/objectbox/)  
-
-[![Travis branch](https://travis-ci.org/hedywings/objectbox.svg?branch=master)](https://travis-ci.org/hedywings/objectbox)
-[![npm](https://img.shields.io/npm/v/objectbox.svg?maxAge=2592000)](https://www.npmjs.com/package/objectbox)
-[![npm](https://img.shields.io/npm/l/objectbox.svg?maxAge=2592000)](https://www.npmjs.com/package/objectbox)
-
-<br />
-
-## Table of Contents
-
-1. [Overview](#Overview)    
-2. [Installation](#Installation)  
-3. [Basic Usage](#Usage)  
-2. [APIs](#APIs)  
-6. [Contributors](#Contributors)  
-7. [License](#License)  
-
-<br />
-
 <a name="Overview"></a>
 ## 1. Overview
 
@@ -54,30 +32,9 @@ var Objectbox = require('objectbox'),
 <a name="APIs"></a>
 ## 4 APIs
 
-* [new Objectbox()](#API_Objectbox)
-* [box.isEmpty()](#API_isEmpty)
-* [box.has()](#API_has)
-* [box.get()](#API_get)
-* [box.getCount()](#API_getCount)
-* [box.getMaxNum()](#API_getMaxNum)
-* [box.find()](#API_find)
-* [box.findFromDb()](#API_findFromDb)
-* [box.filter()](#API_filter)
-* [box.exportAllIds()](#API_exportAllIds)
-* [box.exportAllObjs()](#API_exportAllObjs)
-* [box.set()](#API_set)
-* [box.add()](#API_add)
-* [box.remove()](#API_remove)
-* [box.removeElement()](#API_removeElement)
-* [box.modify()](#API_modify)
-* [box.replace()](#API_replace)
-* [box.sync()](#API_sync)
-* [box.maintain()](#API_maintain)
-
-<br />
-
-*************************************************
 <a name="API_Objectbox"></a>  
+<br />
+*************************************************
 ### new Objectbox([database][, maxNum])  
 
 Create a new instance from Objectbox class.  
@@ -100,8 +57,9 @@ var Objectbox = require('objectbox'),
 var box = new Objectbox(boxPath, 1000);
 ```
 
-*************************************************
 <a name="API_isEmpty"></a>  
+<br />
+*************************************************
 ### .isEmpty()  
 
 Checks if this box is empty.  
@@ -123,8 +81,9 @@ else
     console.log('There are some objects in the box.')
 ```
 
-*************************************************
 <a name="API_has"></a>  
+<br />
+*************************************************
 ### .has(id)  
 
 Checks if there is an obj with the given id in this box .  
@@ -145,8 +104,9 @@ if (box.has(3)) {
 }
 ```
 
-*************************************************
 <a name="API_get"></a>  
+<br />
+*************************************************
 ### .get(id)  
 
 Get an obj from this box with the given id.  
@@ -165,8 +125,9 @@ Get an obj from this box with the given id.
 var obj = box.get(5);
 ```
 
-*************************************************
 <a name="API_getCount"></a>  
+<br />
+*************************************************
 ### .getCount()  
 
 Get the current number of objs stored in this box.  
@@ -185,8 +146,9 @@ Get the current number of objs stored in this box.
 var count = box.getCount(); // 32
 ```
 
-*************************************************
 <a name="API_getMaxNum"></a>  
+<br />
+*************************************************
 ### .getMaxNum()  
 
 Get the maximum number of objs that this box can hold.  
@@ -205,8 +167,9 @@ Get the maximum number of objs that this box can hold.
 var maxNum = box.getMaxNum();   // 1000
 ```
 
-*************************************************
 <a name="API_find"></a> 
+<br />
+*************************************************
 ### .find(predicate)  
 
 Iterates over objs in this box, and returns the first obj `predicate` returns truthy for.  
@@ -231,8 +194,9 @@ box.find(function(obj) {        // returns user1
 });
 ```
 
-*************************************************
 <a name="API_findFromDb"></a>  
+<br />
+*************************************************
 ### .findFromDb(query, callback)  
 
 Looks for stored objs that matched the `query` from persistence.  
@@ -269,8 +233,9 @@ box.findFromDb({ same: 'hi' }, function (err, docs) {
 });
 ``` 
 
-*************************************************
 <a name="API_filter"></a>  
+<br />
+*************************************************
 ### .filter(path[, value])  
 
 Iterates over objs in box, and returns an array of objs that `predicate` returns truthy for.  
@@ -298,8 +263,9 @@ box.filter(function(obj) {  // returns [ user1 ]
 box.filter('active', true); // returns [ user1, user2 ]
 ```
 
-*************************************************
 <a name="API_exportAllIds"></a>  
+<br />
+*************************************************
 ### .exportAllIds()  
 
 Export all id of objs stored in this box.  
@@ -322,8 +288,9 @@ Export all id of objs stored in this box.
 box.exportAllObjs();    // [ 0, 1 ]
 ```
 
-*************************************************
 <a name="API_exportAllObjs"></a>  
+<br />
+*************************************************
 ### .exportAllObjs()  
 
 Export all objs stored in the box.  
@@ -346,8 +313,9 @@ Export all objs stored in the box.
 box.exportAllObjs();    // [ { a: '1' }, { b: 2 } ]
 ```
 
-*************************************************
 <a name="API_set"></a>  
+<br />
+*************************************************
 ### .set(id, obj, callback)  
 
 Store an obj into this box with a specified id. If `obj` has a synchronous `dump()` method, the box will invoke it to get the returned data which will be stored in database. This leaves you an opportunity to decide what kind of data you'd like to store in database. If `obj` does not has a `dump()` method, it will be stringified by NeDB and be stored in database.  
@@ -401,8 +369,9 @@ box.set(2, obj2, function (err, id) {
 });
 ```
 
-*************************************************
 <a name="API_add"></a>  
+<br />
+*************************************************
 ### .add(obj, callback)  
 
 Store an obj to the box. If `obj` has a synchronous `dump()` method, the box will invoke it to get the returned data which will be stored in database. This leaves you an opportunity to decide what kind of data you'd like to store in database. If `obj` does not has a `dump()` method, it will be stringified by NeDB and be stored in database.  
@@ -427,7 +396,7 @@ var obj = {
         z: 2
     };
 
-obj.add(obj, function (err, id) {
+box.add(obj, function (err, id) {
     if (err)
         console.log(err)
     else
@@ -435,8 +404,9 @@ obj.add(obj, function (err, id) {
 });
 ```
 
-*************************************************
 <a name="API_remove"></a>  
+<br />
+*************************************************
 ### .remove(id, callback)  
 
 Remove an obj with specified id from box, and its record in database will also be deleted.  
@@ -461,8 +431,9 @@ box.remove(3, function (err) {
 });
 ```
 
-*************************************************
 <a name="API_removeElement"></a>  
+<br />
+*************************************************
 ### .removeElement(id)  
 
 Remove an obj with the specified id from box, but keeps its data in database.  
@@ -488,8 +459,9 @@ if (!box.removeElement(60))
     console.log('Remove agagin, removal fails.');
 ```
 
-*************************************************
 <a name="API_modify"></a>  
+<br />
+*************************************************
 ### .modify(id, path, snippet, callback)  
 
 Modify a certain snippet of obj with the given direct path.  
@@ -562,8 +534,9 @@ box.modify(27, 'x', 'hello', function (err, diffSnippet) {
 });
 ```
 
-*************************************************
 <a name="API_replace"></a>  
+<br />
+*************************************************
 ### .replace(id, path, value, callback)  
 
 Replace a new value at the given direct path of obj.  
@@ -654,8 +627,9 @@ box.replace(27, 'x', 'hello', function (err, numReplaced) {
 });
 ```
 
-*************************************************
 <a name="API_sync"></a>  
+<br />
+*************************************************
 ### .sync(id, callback)
 
 Sync the specified obj between box and database.
@@ -678,11 +652,9 @@ box.sync(1, function (err) {
 });
 ```
 
-<br />
-
-
-*************************************************
 <a name="API_maintain"></a>  
+<br />
+*************************************************
 ### .maintain(callback)  
 
 Maintain and sync the obj data between box and database. At first, the box will check for those objs exist in database but not in box. Those objs found at this step will be deleted from database. Finally, each obj in box will dump itself to database again.  
@@ -703,40 +675,3 @@ box.maintain(function (err) {
         console.log(err); 
 });
 ```
-
-<br />
-
-<a name="Contributors"></a>
-## 5 Contributors
-
-* [Hedy Wang](https://www.npmjs.com/~hedywings)  
-* [Simen Li](https://www.npmjs.com/~simenkid)  
-* [Peter Yi](https://www.npmjs.com/~petereb9)  
-
-<br />
-
-<a name="License"></a>
-## 6 License
-
-The MIT License (MIT)
-
-Copyright (c) 2016
-Hedy Wang <hedywings@gmail.com>, Simen Li <simenkid@gmail.com>, and Peter Yi <peter.eb9@gmail.com>
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:  
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
