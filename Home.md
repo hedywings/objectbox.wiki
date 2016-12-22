@@ -33,7 +33,6 @@ var Objectbox = require('objectbox'),
 ## 4 APIs
 
 <a name="API_Objectbox"></a>  
-<br />
 ### new Objectbox([database][, maxNum])  
 
 Create a new instance from Objectbox class.  
