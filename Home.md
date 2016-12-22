@@ -710,11 +710,9 @@ where `db` is an object on behalf of a datastore. You should make sure that the 
 * [db.findAll()](#API_findAll)
 * [db.find()](#API_find)
 
-<br />
-
-
-*************************************************
 <a name="API_insert"></a>  
+<br />
+*************************************************
 ### .insert(doc, callback)  
 
 Insert a document to the datastore. This method should make sure that if the document already exists in the datastore. If it does, use new document to update the old one.  
@@ -730,8 +728,9 @@ Insert a document to the datastore. This method should make sure that if the doc
 
 - (*None*)
 
-*************************************************
 <a name="API_removeById"></a>  
+<br />
+*************************************************
 ### .removeById(id, callback)  
 
 Remove a document from datastore by the given id.  
@@ -745,8 +744,9 @@ Remove a document from datastore by the given id.
 
 - (*None*)
 
-*************************************************
 <a name="API_findById"></a>  
+<br />
+*************************************************
 ### .findById(id, callback)  
 
 Find a document from datastore by the given id.  
@@ -760,8 +760,9 @@ Find a document from datastore by the given id.
 
 - (*None*)
 
-*************************************************
 <a name="API_modify"></a>  
+<br />
+*************************************************
 ### .modify(id, path, snippet, callback)  
 
 Modify a snippet in the document with the given path.  
@@ -777,8 +778,9 @@ Modify a snippet in the document with the given path.
 
 - (*None*)
 
-*************************************************
 <a name="API_replace"></a>  
+<br />
+*************************************************
 ### .replace(id, path, value, callback)  
 
 Replace a value in the document with the given path.  
@@ -794,8 +796,9 @@ Replace a value in the document with the given path.
 
 - (*None*)
 
-*************************************************
 <a name="API_findAll"></a>  
+<br />
+*************************************************
 ### .findAll(callback)  
 
 Get all documents stored in the datastore.  
@@ -808,8 +811,9 @@ Get all documents stored in the datastore.
 
 - (*None*)
 
-*************************************************
 <a name="API_find"></a>  
+<br />
+*************************************************
 ### .find(query, callback)  
 
 It is a NeDB [find](https://www.npmjs.com/package/nedb#finding-documents) method, which follows the MongoDB **find** behavior. You should provide this method on your datastore with the same behavior for **objectbox**. (It would be cool if you are using MongoDB as the datastore, you just don't have to implement this method.)  
