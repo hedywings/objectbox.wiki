@@ -21,4 +21,5 @@
 * [.replace()](#API_replace)
 * [.sync()](#API_sync)
 * [.maintain()](#API_maintain)
+  
 **[5. Advanced Topic]**  
